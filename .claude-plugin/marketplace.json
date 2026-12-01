@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "second-angle-skill",
+  "description": "The second camera angle skill for Claude: one clip in, a side angle out, with GPT Image and MAGI-2 in Higgsfield",
+  "owner": {
+    "name": "Artur Rioni"
+  },
+  "plugins": [
+    {
+      "name": "second-angle",
+      "description": "Makes a second camera angle of a talking-head clip filmed with one camera, with GPT Image and MAGI-2 through the Higgsfield connector.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/arturioni/second-angle-skill"
+    }
+  ]
+}

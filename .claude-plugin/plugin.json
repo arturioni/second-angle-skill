@@ -1,0 +1,19 @@
+{
+  "name": "second-angle",
+  "description": "A Claude skill that makes a second camera angle of a talking-head clip filmed with one camera. It finds the angle on a cheap GPT Image still first, then gives MAGI-2 the still and the clip, through the Higgsfield connector.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Artur Rioni",
+    "url": "https://arturioni.com"
+  },
+  "homepage": "https://github.com/arturioni/second-angle-skill",
+  "repository": "https://github.com/arturioni/second-angle-skill",
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "higgsfield",
+    "magi-2",
+    "camera-angle",
+    "talking-head"
+  ]
+}
